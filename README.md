@@ -7,6 +7,8 @@
 
 <p align="center"><a href="https://github.com/bahrawyX/fileo-releases/releases/latest"><b>⬇ Download the latest version</b></a></p>
 
+<p align="center">Free for Windows 11 (64-bit). No account, no ads, no telemetry.</p>
+
 ![fileo's Home with the dock below it: Start, pinned and open apps, now playing, weather, prayer times, processor, volume, Wi-Fi and Bluetooth, clipboard and the clock](screenshot.png)
 
 This repository only hosts the installers.
